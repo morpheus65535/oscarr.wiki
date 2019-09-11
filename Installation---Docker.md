@@ -8,7 +8,7 @@ docker create \
     -v /path/to/config/directory/on/host:/oscarr/data \
     -e TZ=America/Toronto \
     --restart=always \
-    morpheus65535/bazarr:latest
+    morpheus65535/oscarr:latest
 ```
 
 * `-p 5656` - the port(s)
